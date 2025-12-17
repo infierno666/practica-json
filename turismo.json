@@ -1,0 +1,22 @@
+{
+    "lugar": "Parque Nacional Torotoro",
+    "ubicacion": "Potosí, Bolivia",
+    "descripcion": "Un parque nacional conocido por sus formaciones rocosas, profundos cañones, cavernas y huellas de dinosaurios.",
+    "actividades": [
+        "Senderismo en Ciudad de Itas",
+        "Exploración de la Caverna de Umajalanta",
+        "Observación de huellas de dinosaurios",
+        "Visita a las cascadas del Vergel"
+    ],
+    "gastronomia": [
+        "Plato Torotoreño",
+        "Chicharrón de cerdo",
+        "Refresco de tumbo"
+    ],
+    "precioEntrada": 100,
+    "moneda": "BOB",
+    "horarios": {
+        "lunes_viernes": "08:00 - 17:00",
+        "sabado_domingo": "07:00 - 18:00"
+    }
+}
